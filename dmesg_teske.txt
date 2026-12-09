@@ -1,0 +1,36 @@
+
+[144713.517130] usb 3-5: reset full-speed USB device number 3 using xhci_hcd
+[144733.472644] nvidia 0000:02:00.0: Enabling HDA controller
+[145457.895154] usb 3-5: reset full-speed USB device number 3 using xhci_hcd
+[145458.148156] usb 3-5: reset full-speed USB device number 3 using xhci_hcd
+[145567.795007] usb 3-3: new high-speed USB device number 6 using xhci_hcd
+[145567.919125] usb 3-3: New USB device found, idVendor=0e8d, idProduct=2000, bcdDevice= 1.00
+[145567.919682] usb 3-3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[145567.919685] usb 3-3: Product: MT65xx Preloader
+[145567.919688] usb 3-3: Manufacturer: MediaTek
+[145568.039824] cdc_acm 3-3:1.0: Zero length descriptor references
+[145568.039828] cdc_acm 3-3:1.0: probe with driver cdc_acm failed with error -22
+[145568.063251] cdc_acm 3-3:1.1: ttyACM0: USB ACM device
+[145568.063287] usbcore: registered new interface driver cdc_acm
+[145568.063289] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[145570.631187] usb 3-3: USB disconnect, device number 6
+[145585.694953] usb 3-5: reset full-speed USB device number 3 using xhci_hcd
+[145585.948906] usb 3-5: reset full-speed USB device number 3 using xhci_hcd
+[145980.851720] usb 3-5: reset full-speed USB device number 3 using xhci_hcd
+[145981.108729] usb 3-5: reset full-speed USB device number 3 using xhci_hcd
+[146007.409995] nvidia 0000:02:00.0: Enabling HDA controller
+[146038.877725] usb 3-3: new high-speed USB device number 7 using xhci_hcd
+[146039.001813] usb 3-3: New USB device found, idVendor=0e8d, idProduct=2000, bcdDevice= 1.00
+[146039.002373] usb 3-3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[146039.002374] usb 3-3: Product: MT65xx Preloader
+[146039.002375] usb 3-3: Manufacturer: MediaTek
+[146039.025109] cdc_acm 3-3:1.0: Zero length descriptor references
+[146039.025116] cdc_acm 3-3:1.0: probe with driver cdc_acm failed with error -22
+[146039.105531] cdc_acm 3-3:1.1: ttyACM0: USB ACM device
+[146039.410221] usb 3-3: USB disconnect, device number 7
+[146040.080712] usb 3-3: new high-speed USB device number 8 using xhci_hcd
+[146040.205796] usb 3-3: New USB device found, idVendor=0e8d, idProduct=0003, bcdDevice= 1.00
+[146040.205960] usb 3-3: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+[146040.208948] cdc_acm 3-3:1.0: ttyACM0: USB ACM device
+[146040.233607] usbcore: registered new interface driver option
+[146040.233641] usbserial: USB Serial support registered for GSM modem (1-port)
